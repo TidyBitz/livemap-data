@@ -1,0 +1,334 @@
+{
+ "v": 1,
+ "note": "Every file is a verbatim copy of its source. bytes/sha256 null: not yet uploaded (tools/upload-imagery.sh prints them).",
+ "files": [
+  {
+   "path": "borders/ne_10m_admin_1_label_points.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_10m_admin_1_label_points.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_1_label_points.geojson",
+   "bytes": 4384744,
+   "sha256": "73b90ea0d39cbc081bb9d993510e1fc6410dcc7f07c945a2aa725b70427d6854",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_10m_populated_places_simple.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_10m_populated_places_simple.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson",
+   "bytes": 4932147,
+   "sha256": "fd3fa867a320cbd5c5b6bb5bc550afeec2939fb2cef688e508007282a55ac42f",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_10m_time_zones.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_10m_time_zones.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_time_zones.geojson",
+   "bytes": 3527701,
+   "sha256": "aa52ab97e5f906693f31fe2e625c9d6be78a4e74fcd4142a7261235b355cacfe",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_110m_admin_0_boundary_lines_land.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_110m_admin_0_boundary_lines_land.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_boundary_lines_land.geojson",
+   "bytes": 340010,
+   "sha256": "d42479fd79552cca4eec7f85fcdca717a790d29ff06be7676f1af0568c6d3f7c",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_110m_admin_0_countries.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_110m_admin_0_countries.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+   "bytes": 838726,
+   "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_110m_coastline.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_110m_coastline.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_coastline.geojson",
+   "bytes": 139907,
+   "sha256": "851f581ff5ffb844deed8ae1a9ce22e3c4bb3d74fa342cadb5d8e39b41ae7c3c",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_110m_lakes.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_110m_lakes.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_lakes.geojson",
+   "bytes": 36648,
+   "sha256": "eb02ecc86c82004fccbf979058bfabbbd6c2d07968c7844d38eb1c9152d2ffc9",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_110m_rivers_lake_centerlines.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_110m_rivers_lake_centerlines.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_rivers_lake_centerlines.geojson",
+   "bytes": 38087,
+   "sha256": "55aa4497405afc07cdc931b7fbe062c4d6693ba2a550c0d24899953f5d507c8d",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_50m_admin_0_boundary_lines_land.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_50m_admin_0_boundary_lines_land.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_boundary_lines_land.geojson",
+   "bytes": 760189,
+   "sha256": "2faac4f6b34386f3d21b6e018cf151f241f00e5c936d44dd17d7d9bfb147fa48",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_50m_admin_0_countries.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_50m_admin_0_countries.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+   "bytes": 3083490,
+   "sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_50m_admin_1_states_provinces_lines.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_50m_admin_1_states_provinces_lines.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_1_states_provinces_lines.geojson",
+   "bytes": 882513,
+   "sha256": "72cca93c850d412628a5da4bc5ebfe21ba4d376eb34611bde6b623ee73f0fdcf",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_50m_coastline.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_50m_coastline.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_coastline.geojson",
+   "bytes": 1640858,
+   "sha256": "271f1c4c1908312bac6b29d158ea1356544beafc129f260005300913aa5ea283",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_50m_geography_marine_polys.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_50m_geography_marine_polys.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_geography_marine_polys.geojson",
+   "bytes": 1163418,
+   "sha256": "6fe58083e0cc5c7fad9e396970e28a8580bbd8770cfa4d1d7b5a34423e912f97",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_50m_lakes.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_50m_lakes.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_lakes.geojson",
+   "bytes": 876018,
+   "sha256": "d350b75978b26fe839b797c2c529b2fb8f47fb3983c03f4964e36d5df9378a52",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "borders/ne_50m_rivers_lake_centerlines.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_50m_rivers_lake_centerlines.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_rivers_lake_centerlines.geojson",
+   "bytes": 827318,
+   "sha256": "f286e0ce978fde999ca2d7a78c764be08542e19b63cded52b05c12d5173ccc51",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "plates/PB2002_boundaries.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/plates/PB2002_boundaries.geojson",
+   "source": "https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json",
+   "bytes": 226378,
+   "sha256": "42b3e0876a7e40f133e958ba7ab85f8851b5c693a046fbc3b138e7751863d92a",
+   "licence": "PB2002 (Peter Bird), ODC Attribution"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200401.3x5400x2700.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200401.3x5400x2700.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/january/world.topo.bathy.200401.3x5400x2700.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200401.3x21600x10800.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200401.3x21600x10800.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/january/world.topo.bathy.200401.3x21600x10800.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200402.3x5400x2700.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200402.3x5400x2700.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/february/world.topo.bathy.200402.3x5400x2700.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200402.3x21600x10800.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200402.3x21600x10800.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/february/world.topo.bathy.200402.3x21600x10800.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200403.3x5400x2700.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200403.3x5400x2700.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/march/world.topo.bathy.200403.3x5400x2700.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200403.3x21600x10800.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200403.3x21600x10800.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/march/world.topo.bathy.200403.3x21600x10800.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200404.3x5400x2700.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200404.3x5400x2700.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/april/world.topo.bathy.200404.3x5400x2700.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200404.3x21600x10800.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200404.3x21600x10800.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/april/world.topo.bathy.200404.3x21600x10800.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200405.3x5400x2700.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200405.3x5400x2700.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/may/world.topo.bathy.200405.3x5400x2700.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200405.3x21600x10800.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200405.3x21600x10800.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/may/world.topo.bathy.200405.3x21600x10800.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200406.3x5400x2700.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200406.3x5400x2700.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/june/world.topo.bathy.200406.3x5400x2700.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200406.3x21600x10800.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200406.3x21600x10800.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/june/world.topo.bathy.200406.3x21600x10800.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200407.3x5400x2700.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200407.3x5400x2700.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/july/world.topo.bathy.200407.3x5400x2700.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200407.3x21600x10800.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200407.3x21600x10800.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/july/world.topo.bathy.200407.3x21600x10800.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200408.3x5400x2700.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200408.3x5400x2700.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/august/world.topo.bathy.200408.3x5400x2700.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200408.3x21600x10800.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200408.3x21600x10800.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/august/world.topo.bathy.200408.3x21600x10800.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200409.3x5400x2700.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200409.3x5400x2700.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/september/world.topo.bathy.200409.3x5400x2700.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200409.3x21600x10800.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200409.3x21600x10800.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/september/world.topo.bathy.200409.3x21600x10800.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200410.3x5400x2700.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200410.3x5400x2700.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/october/world.topo.bathy.200410.3x5400x2700.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200410.3x21600x10800.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200410.3x21600x10800.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/october/world.topo.bathy.200410.3x21600x10800.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200411.3x5400x2700.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200411.3x5400x2700.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/november/world.topo.bathy.200411.3x5400x2700.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200411.3x21600x10800.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200411.3x21600x10800.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/november/world.topo.bathy.200411.3x21600x10800.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200412.3x5400x2700.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200412.3x5400x2700.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/december/world.topo.bathy.200412.3x5400x2700.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/world.topo.bathy.200412.3x21600x10800.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/world.topo.bathy.200412.3x21600x10800.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/december/world.topo.bathy.200412.3x21600x10800.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "imagery/BlackMarble_2016_3km.jpg",
+   "mirror": "https://github.com/TidyBitz/livemap-data/releases/download/imagery/BlackMarble_2016_3km.jpg",
+   "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg",
+   "bytes": null,
+   "sha256": null,
+   "licence": "NASA Earth Observatory, public domain"
+  }
+ ]
+}
