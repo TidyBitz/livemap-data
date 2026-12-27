@@ -329,6 +329,23 @@
    "bytes": 8106233,
    "sha256": "230aac448ae68c358be433dd518888cccb3a85ccf66f7b44326441c324ad6725",
    "licence": "NASA Earth Observatory, public domain"
+  },
+  {
+   "path": "borders/ne_10m_rivers_lake_centerlines.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_10m_rivers_lake_centerlines.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_rivers_lake_centerlines.geojson",
+   "bytes": 7307743,
+   "sha256": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a",
+   "licence": "Natural Earth, public domain"
+  },
+  {
+   "path": "derived/ne_10m_roads_major.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/derived/ne_10m_roads_major.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_roads.geojson",
+   "derived_by": "tools/thin-roads.py",
+   "bytes": 6871205,
+   "sha256": "038d7d5206101753b595d886174a9d757b070b96ee3e03cdb8277f48598e31d1",
+   "licence": "Natural Earth, public domain"
   }
  ]
 }

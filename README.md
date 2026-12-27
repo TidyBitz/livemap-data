@@ -14,6 +14,7 @@ from and its SHA-256.
 |---|---|---|
 | `borders/` | Natural Earth GeoJSON: coastlines, countries, states, time zones, populated places, rivers, lakes, seas | in git (23 MB) |
 | `plates/` | PB2002 plate boundaries | in git |
+| `derived/` | files made from a source by a script in `tools/`: the major roads thinned from Natural Earth's 50 MB roads file | in git |
 | `imagery/` | NASA Blue Marble monthly maps (5 400 px and 21 600 px), Black Marble night lights | **release assets** (see below) - too large for git |
 
 The imagery is attached to a GitHub release named `imagery` rather than committed: GitHub refuses files over
