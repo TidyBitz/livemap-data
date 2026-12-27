@@ -11,6 +11,14 @@
    "licence": "Natural Earth, public domain"
   },
   {
+   "path": "borders/ne_10m_airports.geojson",
+   "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_10m_airports.geojson",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_airports.geojson",
+   "bytes": 1217477,
+   "sha256": "28892a892f670f1cf654c62253c6169fdc2504b92c956addb4ac8224f50cebe0",
+   "licence": "Natural Earth, public domain"
+  },
+  {
    "path": "borders/ne_10m_populated_places_simple.geojson",
    "mirror": "https://raw.githubusercontent.com/TidyBitz/livemap-data/main/borders/ne_10m_populated_places_simple.geojson",
    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson",
